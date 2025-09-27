@@ -1,0 +1,2 @@
+global using IFallout4Environment = Mutagen.Bethesda.Environments.IGameEnvironment<Mutagen.Bethesda.Fallout4.IFallout4Mod, Mutagen.Bethesda.Fallout4.IFallout4ModGetter>;
+global using IItemModContext = Mutagen.Bethesda.Plugins.Cache.IModContext<Mutagen.Bethesda.Fallout4.IFallout4Mod, Mutagen.Bethesda.Fallout4.IFallout4ModGetter, Mutagen.Bethesda.Fallout4.IItem, Mutagen.Bethesda.Fallout4.IItemGetter>;

@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- Перемещаем промежуточные файлы (obj/) в build/ -->
+    <BaseIntermediateOutputPath>build\obj\</BaseIntermediateOutputPath>
+    
+    <!-- Перемещаем бинарные файлы в build/ -->
+    <BaseOutputPath>build\bin\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
